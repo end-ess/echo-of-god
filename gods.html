@@ -26,7 +26,7 @@
 <link rel="alternate" type="application/rss+xml" title="Theophony" href="https://end-ess.github.io/echo-of-god/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Noto+Serif+SC:wght@500;700;900&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="home.css?v=202612061934">
 </head>
 <body><a class="sr" href="#main">跳到正文</a>
 <header class="top"><div class="wrap">
@@ -62,8 +62,8 @@
 <div style="display:flex;flex-direction:column;gap:4px"><span class="serif" style="color:var(--ink);font-size:18px;letter-spacing:3px">神谱复调 <span class="cinzel" style="font-size:12px;color:var(--gold)">THEOPHONY</span></span><span>© 2026 endless · <span data-mail>end1essenly [at] gmail.com</span></span></div>
 <nav aria-label="Footer"><a href="privacy.html">隐私政策</a><a href="terms.html">用户协议</a><a href="delete-account.html">删除账号和数据</a><a href="press.html">媒体资料</a><a href="https://end-ess.github.io/echo-of-god/feed.xml">RSS</a></nav>
 </div></footer>
-<script src="site.js"></script>
-<script src="data/gods.js"></script>
+<script src="site.js?v=202612061934"></script>
+<script src="data/gods.js?v=202612061934"></script>
 <script>
 (function(){
  var LANG='zh',P='',G=window.GODS||[],FAC=[["divine", "神域"], ["north", "北境"], ["titan", "提坦"], ["central", "中原"], ["abyss", "深渊"]],ST=["生命", "伤害", "范围", "移速", "费用"];
@@ -80,7 +80,7 @@
  function facName(g){return g.f.map(function(f){for(var i=0;i<FAC.length;i++)if(FAC[i][0]===FK[f])return FAC[i][1];return f;}).join(' · ');}
  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
  function detail(){var g=G.filter(function(x){return x.s===pick;})[0];if(!g)return;var d=L(g);
-  var im=document.getElementById('dimg');im.src=P+'img/gods/'+g.s+'.webp';im.alt=d.n;
+  var im=document.getElementById('dimg');im.src=P+'img/gods/'+g.s+'.webp?v=202612061934';im.alt=d.n;
   document.getElementById('dname').textContent=d.n;document.getElementById('den').textContent=LANG==='en'?'':g.en.n.toUpperCase();
   var tg=document.getElementById('dtags');tg.innerHTML='';tg.appendChild(el('span','tag',facName(g)));d.r.forEach(function(r){var s=el('span','tag',r);s.style.borderColor='var(--line2)';s.style.color='var(--muted)';tg.appendChild(s);});
   var st=document.getElementById('dstats');st.innerHTML='';for(var i=0;i<5;i++){var c=el('div');var v=g.st[i];c.appendChild(el('b',null,v>=1e8?'∞':String(v)));c.appendChild(el('span',null,ST[i]));st.appendChild(c);}
@@ -94,7 +94,7 @@
   G.forEach(function(g){var d=L(g);if(tab!=='all'&&!g.f.some(function(f){return FK[f]===tab;}))return;if(role&&d.r.indexOf(role)<0)return;
    if(s&&[g.zh.n,g.tw.n,g.ja.n,g.en.n].join('|').toLowerCase().indexOf(s)<0)return;n++;if(!first)first=g.s;if(g.s===pick)still=true;
    var b=document.createElement('button');b.type='button';b.className='godbtn';b.setAttribute('aria-pressed',g.s===pick?'true':'false');
-   var im=el('img');im.src=P+'img/gods/'+g.s+'.webp';im.alt='';im.loading='lazy';b.appendChild(im);
+   var im=el('img');im.src=P+'img/gods/'+g.s+'.webp?v=202612061934';im.alt='';im.loading='lazy';b.appendChild(im);
    var sp=el('span');sp.appendChild(el('b',null,d.n));sp.appendChild(el('i',null,facName(g)));b.appendChild(sp);
    b.onclick=function(){pick=g.s;history.replaceState(null,'','#'+g.s);render();if(window.innerWidth<900)document.querySelector('.detail').scrollIntoView({behavior:'smooth'});};list.appendChild(b);});
   if(!n)list.appendChild(el('p',null,'没有找到这位神格。'));
