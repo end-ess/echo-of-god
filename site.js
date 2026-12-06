@@ -1,4 +1,4 @@
-/* 神之回响官网公用脚本（2026-10-21）
+/* 神谱复调官网公用脚本（2026-10-21）
    联系邮箱用脚本拼出来，避免被爬虫直接收进垃圾邮件名单；没有脚本时页面里显示 “end1essenly [at] gmail.com”。 */
 (function(){
  var addr=['end1essenly','gmail.com'].join('@');
