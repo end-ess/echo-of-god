@@ -22,6 +22,7 @@
 <url><loc>https://end-ess.github.io/echo-of-god/gods/clotho.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/lachesis.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/atropos.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/gods/antaeus.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/heracles.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/achilles.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/chaos.html</loc></url>
@@ -30,6 +31,8 @@
 <url><loc>https://end-ess.github.io/echo-of-god/gods/selene.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/iris.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/hemera.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/gods/hebe.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/gods/chiron.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/asteria.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/prometheus.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/epimetheus.html</loc></url>
@@ -38,6 +41,7 @@
 <url><loc>https://end-ess.github.io/echo-of-god/gods/alala.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/deimos.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/phobos.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/gods/kydoimos.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/hybris.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/persephone.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/hecate.html</loc></url>
@@ -56,6 +60,7 @@
 <url><loc>https://end-ess.github.io/echo-of-god/gods/hypnos.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/oizys.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/skotos.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/gods/zelus.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/nike.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/dike.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/astraea.html</loc></url>
@@ -90,6 +95,7 @@
 <url><loc>https://end-ess.github.io/echo-of-god/gods/brunhild.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/sigurd.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/gerd.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/gods/beowulf.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/ullr.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/skadi.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/hel.html</loc></url>
@@ -156,6 +162,7 @@
 <url><loc>https://end-ess.github.io/echo-of-god/gods/biancheng-wang.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/taishan-wang.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/dushi-wang.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/gods/king-pingdeng.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/zhuanlun-wang.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/shenshu-yulu.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/ox-head-horse-face.html</loc></url>
@@ -167,18 +174,24 @@
 <url><loc>https://end-ess.github.io/echo-of-god/gods/tianwu.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/qiangliang.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/giant-crab.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/gods/luwu.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/di-jiang.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/gods/pangu.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/taowu.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/hundun.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/taotie.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/mazu.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/biyi-bird.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/gods/houyi.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/azathoth.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/gods/nyarlathotep.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/shub.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/galothia.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/ubbo-sathla.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/gods/isef.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/yog-sothoth.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/kotia.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/gods/moross.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/velos.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/the-nameless-mist.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/gods/isura.html</loc></url>
@@ -214,6 +227,7 @@
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/clotho.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/lachesis.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/atropos.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/en/gods/antaeus.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/heracles.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/achilles.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/chaos.html</loc></url>
@@ -222,6 +236,8 @@
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/selene.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/iris.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/hemera.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/en/gods/hebe.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/en/gods/chiron.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/asteria.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/prometheus.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/epimetheus.html</loc></url>
@@ -230,6 +246,7 @@
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/alala.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/deimos.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/phobos.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/en/gods/kydoimos.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/hybris.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/persephone.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/hecate.html</loc></url>
@@ -248,6 +265,7 @@
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/hypnos.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/oizys.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/skotos.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/en/gods/zelus.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/nike.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/dike.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/astraea.html</loc></url>
@@ -282,6 +300,7 @@
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/brunhild.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/sigurd.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/gerd.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/en/gods/beowulf.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/ullr.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/skadi.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/hel.html</loc></url>
@@ -348,6 +367,7 @@
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/biancheng-wang.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/taishan-wang.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/dushi-wang.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/en/gods/king-pingdeng.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/zhuanlun-wang.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/shenshu-yulu.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/ox-head-horse-face.html</loc></url>
@@ -359,18 +379,24 @@
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/tianwu.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/qiangliang.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/giant-crab.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/en/gods/luwu.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/di-jiang.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/en/gods/pangu.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/taowu.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/hundun.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/taotie.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/mazu.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/biyi-bird.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/en/gods/houyi.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/azathoth.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/en/gods/nyarlathotep.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/shub.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/galothia.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/ubbo-sathla.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/en/gods/isef.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/yog-sothoth.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/kotia.html</loc></url>
+<url><loc>https://end-ess.github.io/echo-of-god/en/gods/moross.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/velos.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/the-nameless-mist.html</loc></url>
 <url><loc>https://end-ess.github.io/echo-of-god/en/gods/isura.html</loc></url>
