@@ -26,7 +26,7 @@
 <link rel="alternate" type="application/rss+xml" title="Theophony" href="https://end-ess.github.io/echo-of-god/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Noto+Serif+SC:wght@500;700;900&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../home.css?v=202612120150">
+<link rel="stylesheet" href="../home.css?v=202612120522">
 </head>
 <body><a class="sr" href="#main">本文へ移動</a>
 <header class="top"><div class="wrap">
@@ -37,7 +37,7 @@
 </div></header>
 <main id="main" class="wrap" style="padding-top:48px;padding-bottom:40px">
 <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:24px">
-<div><h1 class="serif" style="margin:0;font-size:44px;letter-spacing:6px">神格図鑑</h1><div style="color:var(--muted);margin-top:8px">ゲーム内の全216柱（召喚物を除く）· 表示中 <span id="shown">216</span> 柱</div></div>
+<div><h1 class="serif" style="margin:0;font-size:44px;letter-spacing:6px">神格図鑑</h1><div style="color:var(--muted);margin-top:8px">ゲーム内の全217柱（召喚物を除く）· 表示中 <span id="shown">217</span> 柱</div></div>
 <label class="search">検索<input id="q" type="search" placeholder="神格の名前" autocomplete="off"></label>
 </div>
 <div class="tabs" role="tablist" aria-label="五つの神系" id="tabs"></div>
@@ -62,8 +62,8 @@
 <div style="display:flex;flex-direction:column;gap:4px"><span class="serif" style="color:var(--ink);font-size:18px;letter-spacing:3px">テオフォニー <span class="cinzel" style="font-size:12px;color:var(--gold)">THEOPHONY</span></span><span>© 2026 endless · <span data-mail>end1essenly [at] gmail.com</span></span></div>
 <nav aria-label="Footer"><a href="../privacy.html">プライバシーポリシー</a><a href="../terms.html">利用規約</a><a href="../delete-account.html">アカウントとデータの削除</a><a href="press.html">プレスキット</a><a href="https://end-ess.github.io/echo-of-god/feed.xml">RSS</a></nav>
 </div></footer>
-<script src="../site.js?v=202612120150"></script>
-<script src="../data/gods.js?v=202612120150"></script>
+<script src="../site.js?v=202612120522"></script>
+<script src="../data/gods.js?v=202612120522"></script>
 <script>
 (function(){
  var LANG='ja',P='../',G=window.GODS||[],FAC=[["divine", "神域"], ["north", "北境"], ["titan", "ティターン"], ["central", "中原"], ["abyss", "深淵"]],ST=["HP", "攻撃", "範囲", "移動", "コスト"];
@@ -80,9 +80,9 @@
  function facName(g){return g.f.map(function(f){for(var i=0;i<FAC.length;i++)if(FAC[i][0]===FK[f])return FAC[i][1];return f;}).join(' · ');}
  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
  function detail(){var g=G.filter(function(x){return x.s===pick;})[0];if(!g)return;var d=L(g);
-  var im=document.getElementById('dimg');im.src=P+'img/gods/'+g.s+'.webp?v=202612120150';im.alt=d.n;
+  var im=document.getElementById('dimg');im.src=P+'img/gods/'+g.s+'.webp?v=202612120522';im.alt=d.n;
   document.getElementById('dname').textContent=d.n;document.getElementById('den').textContent=LANG==='en'?'':g.en.n.toUpperCase();
-  var tg=document.getElementById('dtags');tg.innerHTML='';tg.appendChild(el('span','tag',facName(g)));d.r.forEach(function(r){var s=el('span','tag',r);s.style.borderColor='var(--line2)';s.style.color='var(--muted)';tg.appendChild(s);});
+  var tg=document.getElementById('dtags');tg.innerHTML='';tg.appendChild(el('span','tag',facName(g)));if(d.d){tg.appendChild(el('span','tag','派生神格'));var fa=el('a','tag',d.d);fa.href='#'+(g.fr||'');fa.style.borderColor='var(--line2)';fa.onclick=function(ev){if(!g.fr)return;ev.preventDefault();pick=g.fr;history.replaceState(null,'','#'+g.fr);render();};tg.appendChild(fa);}d.r.forEach(function(r){var s=el('span','tag',r);s.style.borderColor='var(--line2)';s.style.color='var(--muted)';tg.appendChild(s);});
   var st=document.getElementById('dstats');st.innerHTML='';for(var i=0;i<5;i++){var c=el('div');var v=g.st[i];c.appendChild(el('b',null,v>=1e8?'∞':String(v)));c.appendChild(el('span',null,ST[i]));st.appendChild(c);}
   document.getElementById('dskill').textContent=d.t||'';
   var qt=document.getElementById('dquote'),ql=document.getElementById('dql');qt.textContent=d.q?(LANG==='en'?'“'+d.q+'”':'「'+d.q+'」'):'';qt.hidden=ql.hidden=!d.q;
@@ -94,8 +94,8 @@
   G.forEach(function(g){var d=L(g);if(tab!=='all'&&!g.f.some(function(f){return FK[f]===tab;}))return;if(role&&d.r.indexOf(role)<0)return;
    if(s&&[g.zh.n,g.tw.n,g.ja.n,g.en.n].join('|').toLowerCase().indexOf(s)<0)return;n++;if(!first)first=g.s;if(g.s===pick)still=true;
    var b=document.createElement('button');b.type='button';b.className='godbtn';b.setAttribute('aria-pressed',g.s===pick?'true':'false');
-   var im=el('img');im.src=P+'img/gods/'+g.s+'.webp?v=202612120150';im.alt='';im.loading='lazy';b.appendChild(im);
-   var sp=el('span');sp.appendChild(el('b',null,d.n));sp.appendChild(el('i',null,facName(g)));b.appendChild(sp);
+   var im=el('img');im.src=P+'img/gods/'+g.s+'.webp?v=202612120522';im.alt='';im.loading='lazy';b.appendChild(im);
+   var sp=el('span');sp.appendChild(el('b',null,d.n));sp.appendChild(el('i',null,d.d?facName(g)+' · '+d.d:facName(g)));b.appendChild(sp);
    b.onclick=function(){pick=g.s;history.replaceState(null,'','#'+g.s);render();if(window.innerWidth<900)document.querySelector('.detail').scrollIntoView({behavior:'smooth'});};list.appendChild(b);});
   if(!n)list.appendChild(el('p',null,'該当する神格がいません。'));
   if(!still&&first){pick=first;if(list.firstChild&&list.firstChild.setAttribute)list.firstChild.setAttribute('aria-pressed','true');}
